@@ -113,46 +113,6 @@ Experience the cyber-minimalist aesthetic in both dark and light modes, engineer
 ### Icons & Assets
 - **[Lucide React](https://lucide.dev/)** — Modern, lightweight SVG iconography
 
----
-
-## 📁 Project Structure
-
-```
-My_Portfolio/
-├── public/                     # Static assets (favicons, resume PDF)
-│   ├── favicon.png             # 3D developer avatar favicon
-│   └── Ankit_Yadav_ResumeNew.pdf
-├── src/
-│   ├── assets/
-│   │   └── images/             # Project screenshots & tech logos
-│   ├── components/
-│   │   ├── About.jsx           # Bio, stats counter & highlight cards
-│   │   ├── AnimatedBackground.jsx # CSS-driven ambient floating orbs
-│   │   ├── Contact.jsx         # Getform contact form & clipboard actions
-│   │   ├── Experience.jsx      # Dynamic scroll-filling work timeline
-│   │   ├── Footer.jsx          # Site sitemap, socials & back-to-top
-│   │   ├── Header.jsx          # Frosted glass header, logo & scrollspy
-│   │   ├── Hero.jsx            # Hero banner, GSAP entrance & parallax
-│   │   ├── HeroAnimatedBackground.jsx # Cyber grid & electric beam canvas
-│   │   ├── MapModal.jsx        # Google Maps embed modal
-│   │   ├── ProjectCard.jsx     # Reusable project card with tags & links
-│   │   ├── Review.jsx          # Infinite testimonial marquee
-│   │   ├── Skill.jsx           # Technical skills filter & grid
-│   │   ├── SkillCard.jsx       # Individual skill card
-│   │   └── Work.jsx            # Projects gallery with filter tabs
-│   ├── context/
-│   │   └── ThemeContext.jsx    # Dark/Light mode state & local persistence
-│   ├── App.jsx                 # Root wrapper with LenisGSAPBridge
-│   ├── index.css               # Design tokens, scrollbar & glass classes
-│   └── main.jsx                # Application entry point
-├── portfolio1.png              # Dark mode preview screenshot
-├── portfolio2.png              # Light mode preview screenshot
-├── package.json
-└── vite.config.js
-```
-
----
-
 ## 🚀 Getting Started
 
 Follow these instructions to get a copy of the project running locally.
