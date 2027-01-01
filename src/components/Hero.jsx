@@ -12,6 +12,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import developerAvatar from "../assets/images/developer_3d_avatar.png";
+import heroIcon from "../assets/images/heroIcon.png";
 import HeroAnimatedBackground from "./HeroAnimatedBackground";
 
 import reactIcon from "../assets/images/react.svg";
@@ -379,12 +380,18 @@ const Hero = () => {
                 <div className="absolute w-52 sm:w-64 md:w-72 h-52 sm:h-64 md:h-72 rounded-full bg-gradient-to-tr from-orange-500/25 via-amber-500/15 to-transparent dark:from-sky-500/30 dark:via-cyan-400/20 dark:to-transparent blur-3xl pointer-events-none -z-10" />
 
                 {/* Clean circular frame with accent ring */}
-                <div className="relative w-44 h-44 sm:w-52 sm:h-52 md:w-60 md:h-60 lg:w-66 lg:h-66 rounded-full p-1 sm:p-1.5 bg-gradient-to-b from-white/95 to-orange-100/60 dark:from-slate-800/90 dark:to-slate-900/90 border-2 border-orange-500/35 dark:border-sky-400/30 ring-4 ring-orange-500/15 dark:ring-sky-400/15 backdrop-blur-xl shadow-2xl shadow-orange-500/15 dark:shadow-sky-500/15 transition-all duration-300">
-                  <div className="w-full h-full rounded-full overflow-hidden ring-1 ring-black/5 dark:ring-white/10">
+                <div className="group relative w-44 h-44 sm:w-52 sm:h-52 md:w-60 md:h-60 lg:w-66 lg:h-66 rounded-full p-1 sm:p-1.5 bg-gradient-to-b from-white/95 to-orange-100/60 dark:from-slate-800/90 dark:to-slate-900/90 border-2 border-orange-500/35 dark:border-sky-400/30 ring-4 ring-orange-500/15 dark:ring-sky-400/15 backdrop-blur-xl shadow-2xl shadow-orange-500/15 dark:shadow-sky-500/15 transition-all duration-300">
+                  <div className="relative w-full h-full rounded-full overflow-hidden ring-1 ring-black/5 dark:ring-white/10">
                     <img
                       src={developerAvatar}
                       alt="Ankit Yadav — Frontend & MERN Developer"
-                      className="pt-2 sm:pt-2.5 w-full h-full object-contain object-top transition-transform duration-700 hover:scale-105"
+                      className="pt-2 sm:pt-2.5 w-full h-full object-contain object-top transition-all duration-500 ease-out group-hover:opacity-0 group-hover:scale-95"
+                      loading="eager"
+                    />
+                    <img
+                      src={heroIcon}
+                      alt="Ankit Yadav"
+                      className="absolute inset-0 w-full h-full object-cover object-top opacity-0 scale-105 transition-all duration-500 ease-out group-hover:opacity-100 group-hover:scale-100 pointer-events-none"
                       loading="eager"
                     />
                   </div>

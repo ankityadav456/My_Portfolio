@@ -285,7 +285,7 @@ const Header = ({ theme, toggleTheme }) => {
                     </a>
                   );
                 })}
-                <div className="pt-3 border-t border-slate-200 dark:border-white/10 mt-2 flex items-center justify-between">
+                <div className="pt-3 border-t border-slate-200 dark:border-white/10 mt-2 flex items-center">
                   <a
                     href={resumeUrl}
                     download="Ankit_Yadav_Resume.pdf"
@@ -295,10 +295,6 @@ const Header = ({ theme, toggleTheme }) => {
                     <FileDown size={14} />
                     Download CV
                   </a>
-                  <span className="text-[11px] text-emerald-600 dark:text-emerald-400 font-semibold flex items-center gap-1">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                    Available for Hire
-                  </span>
                 </div>
               </div>
             </motion.div>

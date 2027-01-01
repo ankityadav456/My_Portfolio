@@ -46,10 +46,10 @@ const Contact = () => {
 
           <div className="relative z-10 flex flex-col items-center">
             {/* Pill Badge */}
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-semibold bg-orange-500/10 text-primary border border-orange-500/20 mb-2.5 shadow-2xs">
+            {/* <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-semibold bg-orange-500/10 text-primary border border-orange-500/20 mb-2.5 shadow-2xs">
               <Mail size={13} className="text-primary" />
               <span>06 // GET IN TOUCH</span>
-            </div>
+            </div> */}
 
             {/* Clear, Recognizable Section Title */}
             <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-slate-950 dark:text-white mb-2.5">
@@ -68,12 +68,6 @@ const Contact = () => {
           {/* LEFT COLUMN: CONTACT DETAILS */}
           <div className="lg:col-span-5 flex flex-col justify-between h-full space-y-6 sm:space-y-7">
             <div>
-              {/* STATUS PILL */}
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-600 dark:text-emerald-400 text-xs font-medium mb-4">
-                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                <span>Available for Full-Time Roles & Projects</span>
-              </div>
-
               <h3 className="text-lg sm:text-xl font-bold font-heading text-slate-900 dark:text-white mb-1.5">
                 Contact Information
               </h3>
@@ -287,4 +281,4 @@ const Contact = () => {
 };
 
 export default Contact;
-
+

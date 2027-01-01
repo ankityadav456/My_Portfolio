@@ -83,10 +83,10 @@ const Experience = () => {
 
           <div className="relative z-10 flex flex-col items-center">
             {/* Pill Badge */}
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-semibold bg-orange-500/10 text-primary border border-orange-500/20 mb-2.5 shadow-2xs">
+            {/* <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-semibold bg-orange-500/10 text-primary border border-orange-500/20 mb-2.5 shadow-2xs">
               <Briefcase size={13} className="text-primary" />
-              <span>02 // WORK HISTORY</span>
-            </div>
+              <span>02 // WORK HISTORY</span> */}
+            {/* </div> */}
 
             {/* Clear, Recognizable Section Title */}
             <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-slate-950 dark:text-white mb-2.5">
